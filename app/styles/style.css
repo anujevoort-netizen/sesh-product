@@ -1,0 +1,134 @@
+.text-strike {
+  text-decoration: line-through;
+}
+
+.text-gray {
+  color: gray;
+}
+
+.address-cell {
+  max-width: 1600px;
+  word-wrap: break-word;
+  word-break: normal;
+}
+
+.cell__user-note,
+.cell__avalara-errors {
+  max-width: 400px;
+  width: 400px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.cell__user-note button,
+.cell__avalara-errors button,
+.cell__address-change button {
+  vertical-align: middle;
+}
+
+.cell__user-note button svg,
+.cell__avalara-errors button svg {
+  fill: #fff !important;
+  stroke: gray;
+}
+
+.cell__address-change .svg--altered {
+  fill: #fe646f !important;
+}
+
+.cell__address-change .svg--verified {
+  fill: #2196f3 !important;
+}
+
+.btn-expandable {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0;
+}
+
+.btn-expandable p {
+  max-width: 80%;
+  text-align: left;
+}
+
+.text-bold {
+  font-weight: bold;
+}
+
+.contact_us--header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.contact_us--header h3 {
+  font-size: 24px;
+}
+
+.layout_wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout_wrapper .Polaris-Page.Polaris-Page--fullWidth {
+  flex: 1;
+  margin: 0;
+}
+
+.layout_wrapper .footer_img--logo {
+  margin: 8px 0;
+}
+
+.tooltip-wrapper {
+  max-height: 350px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  pointer-events: all;
+}
+
+.tooltip-wrapper::-webkit-scrollbar-track {
+  width: 6px;
+}
+
+
+.tooltip-wrapper::-webkit-scrollbar-thumb {
+  border-radius: 4rem !important;
+  background: rgb(151, 159, 169);
+}
+
+.shopify-rdp__main .react-datepicker__month .react-datepicker__month-text,
+.shopify-rdp__main .react-datepicker__month .react-datepicker__quarter-text {
+  padding: 8px 0;
+}
+
+.shopify-rdp__main .react-datepicker__day--keyboard-selected,
+.shopify-rdp__main .react-datepicker__month-text--keyboard-selected,
+.shopify-rdp__main .react-datepicker__quarter-text--keyboard-selected,
+.shopify-rdp__main .react-datepicker__year-text--keyboard-selected {
+  background-color: #007a5c;
+  color: white;
+  font-weight: bold;
+}
+
+.layout_wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout_wrapper .Polaris-Page.Polaris-Page--fullWidth {
+  flex: 1;
+  margin: 0;
+}
+
+.layout_wrapper .footer_img--logo {
+  margin: 8px 0;
+}

@@ -1,0 +1,22 @@
+api_version = "2025-07"
+uid = "699f04e6-fa28-c03c-3c9f-3028eb8dfe77afaa8812"
+
+[[extensions]]
+name = "t:name"
+handle = "update-excise-item"
+type = "function"
+
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "purchase.cart-transform.run"
+  input_query = "src/run.graphql"
+  export = "run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"
+
+  [extensions.ui.paths]
+  create = "/"
+  details = "/"

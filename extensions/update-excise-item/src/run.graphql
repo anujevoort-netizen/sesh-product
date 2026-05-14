@@ -1,0 +1,19 @@
+query RunInput {
+  cart {
+    lines {
+      id
+      quantity
+      attribute (key: "Tax") {
+        value
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          id
+          sku
+          title
+        }
+      }
+    }
+  }
+}
